@@ -1,0 +1,7 @@
+,mean,mean,std,std
+setup,Real + matched synthetic,Real only,Real + matched synthetic,Real only
+n_real_per_class,,,,
+5,82.4,74.1,4.0,9.2
+10,86.8,82.4,4.4,11.1
+20,87.3,86.3,4.0,8.0
+40,91.7,92.2,3.7,2.0
